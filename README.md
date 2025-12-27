@@ -55,6 +55,7 @@ Includes appropriate headers (Content-Length, Content-Type, etc.)
 - macOS / Linux compatible
 
      Project Structure
+
 mini_http_server/
 │
 ├── server.py           # main HTTP server implementation
@@ -68,6 +69,7 @@ mini_http_server/
 │   ├── script.js       # optional JS
 │   └── files/          # example directory for indexing
 └── README.md
+
 
      Configuration
 Server settings are defined in config.py:
